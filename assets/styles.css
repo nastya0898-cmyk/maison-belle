@@ -201,7 +201,7 @@ section{padding:7rem 0}
 .form-result span{font-size:.9rem}
 .field input:focus,.field select:focus{border-bottom-color:var(--gold)}
 .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
-@media (max-width:600px){.grid-2{grid-template-columns:1fr}.booking-form{padding:2rem}}
+@media (max-width:600px){.grid-2{grid-template-columns:1fr;gap:0}.booking-form{padding:2rem}}
 .booking-form button{width:100%;margin-top:2.5rem}
 .booking-form .note{margin-top:1.5rem;text-align:center;font-size:.85rem;color:var(--muted-foreground)}
 

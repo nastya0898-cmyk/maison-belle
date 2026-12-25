@@ -5,10 +5,11 @@ Pure HTML / CSS / JS export. No build step. Drop into Netlify and you're live.
 ## Structure
 ```
 .
-├── index.html              Home
+├── index.html              Home (French, main language)
+├── en/                     English version of the same pages
 ├── services.html           Services & pricing
 ├── about.html              Story + team
-├── booking.html            Booking form (Netlify Forms ready)
+├── booking.html            Booking form (sample: nothing is sent or stored)
 ├── contacts.html           Contacts + map
 ├── assets/
 │   ├── styles.css          All styles
