@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>/</loc></url>
-  <url><loc>/services.html</loc></url>
-  <url><loc>/about.html</loc></url>
-  <url><loc>/booking.html</loc></url>
-  <url><loc>/contacts.html</loc></url>
+  <url><loc>https://maison-belle-site.netlify.app/</loc></url>
+  <url><loc>https://maison-belle-site.netlify.app/services</loc></url>
+  <url><loc>https://maison-belle-site.netlify.app/about</loc></url>
+  <url><loc>https://maison-belle-site.netlify.app/booking</loc></url>
+  <url><loc>https://maison-belle-site.netlify.app/contacts</loc></url>
+  <url><loc>https://maison-belle-site.netlify.app/en/</loc></url>
+  <url><loc>https://maison-belle-site.netlify.app/en/services</loc></url>
+  <url><loc>https://maison-belle-site.netlify.app/en/about</loc></url>
+  <url><loc>https://maison-belle-site.netlify.app/en/booking</loc></url>
+  <url><loc>https://maison-belle-site.netlify.app/en/contacts</loc></url>
 </urlset>

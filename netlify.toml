@@ -24,6 +24,24 @@
   to = "/contacts.html"
   status = 200
 
+[[redirects]]
+  from = "/en/services"
+  to = "/en/services.html"
+  status = 200
+[[redirects]]
+  from = "/en/about"
+  to = "/en/about.html"
+  status = 200
+[[redirects]]
+  from = "/en/booking"
+  to = "/en/booking.html"
+  status = 200
+[[redirects]]
+  from = "/en/contacts"
+  to = "/en/contacts.html"
+  status = 200
+
+# Change ?v= in the pages when styles.css or main.js changes
 [[headers]]
   for = "/assets/*"
   [headers.values]
